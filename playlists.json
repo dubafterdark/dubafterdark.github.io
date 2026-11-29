@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-night-bed",
+        "emoji":  "🌙",
+        "title":  "일요일 밤, 이불 속에서 월요일 미루는 노래",
+        "desc":  "일요일 밤 이불 속에서 듣는 9곡",
+        "date":  "2026-11-29",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4Er8qnuopeg0SneYQOnitG",
+        "youtube":  "https://music.youtube.com/playlist?list=PLa_81lR51_4s",
+        "covers":  [
+                       "covers/sunbed-01.jpg",
+                       "covers/sunbed-02.jpg",
+                       "covers/sunbed-03.jpg",
+                       "covers/sunbed-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-six",
         "emoji":  "🌇",
         "title":  "일요일 6시, 벌써 월요일 냄새 나는 노래",
