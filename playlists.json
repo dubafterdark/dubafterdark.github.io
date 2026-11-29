@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-nov-last-night",
+        "emoji":  "🌙",
+        "title":  "11월 마지막 밤, 괜히 올해 돌아보게 되는 노래",
+        "desc":  "한 해 끝자락, 11월 마지막 밤에 듣는 9곡",
+        "date":  "2026-11-29",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6nluyt0PiAHGzj8intPneM",
+        "youtube":  "https://music.youtube.com/playlist?list=PLO7H7UeW83CA",
+        "covers":  [
+                       "covers/novlast-01.jpg",
+                       "covers/novlast-02.jpg",
+                       "covers/novlast-03.jpg",
+                       "covers/novlast-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-dec-eve",
         "emoji":  "🌆",
         "title":  "월요일 버텼다, 내일부터 12월 퇴근길 노래",
