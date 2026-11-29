@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-six",
+        "emoji":  "🌇",
+        "title":  "일요일 6시, 벌써 월요일 냄새 나는 노래",
+        "desc":  "주말 끝자락, 일요일 저녁에 듣는 9곡",
+        "date":  "2026-11-29",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6BHk8nXzrnW8h4J2DOjoGt",
+        "youtube":  "https://music.youtube.com/playlist?list=PLdtYjLVmWT0w",
+        "covers":  [
+                       "covers/sunsix-01.jpg",
+                       "covers/sunsix-02.jpg",
+                       "covers/sunsix-03.jpg",
+                       "covers/sunsix-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-walk-home",
         "emoji":  "🌙",
         "title":  "친구들 다 보내고 혼자 걷는 토요일 밤 노래",
