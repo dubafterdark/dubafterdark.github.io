@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-nov-last",
+        "emoji":  "☀️",
+        "title":  "11월 마지막 날, 월요일 출근길 노래",
+        "desc":  "월요병 날려주는 11월 마지막 출근길 9곡",
+        "date":  "2026-11-29",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/7g14urDXQxSA4oueRRvVfX",
+        "youtube":  "https://music.youtube.com/playlist?list=PLNDkl6DgyT-c",
+        "covers":  [
+                       "covers/monlast-01.jpg",
+                       "covers/monlast-02.jpg",
+                       "covers/monlast-03.jpg",
+                       "covers/monlast-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-night-bed",
         "emoji":  "🌙",
         "title":  "일요일 밤, 이불 속에서 월요일 미루는 노래",
