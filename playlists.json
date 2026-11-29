@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-dec-eve",
+        "emoji":  "🌆",
+        "title":  "월요일 버텼다, 내일부터 12월 퇴근길 노래",
+        "desc":  "11월 마지막 퇴근길에 듣는 9곡",
+        "date":  "2026-11-29",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/23GWK74IY49TxZU75ZorVG",
+        "youtube":  "https://music.youtube.com/playlist?list=PLVvMSnsOjVZM",
+        "covers":  [
+                       "covers/deceve-01.jpg",
+                       "covers/deceve-02.jpg",
+                       "covers/deceve-03.jpg",
+                       "covers/deceve-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-nov-last",
         "emoji":  "☀️",
         "title":  "11월 마지막 날, 월요일 출근길 노래",
