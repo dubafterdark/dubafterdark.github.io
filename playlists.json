@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-longpadding",
+        "emoji":  "☀️",
+        "title":  "롱패딩 개시한 수요일 출근길 노래",
+        "desc":  "추운 수요일 아침, 출근길 텐션 올리는 9곡",
+        "date":  "2026-12-01",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0EaPTAhRrQ9tawXj4wQZ8C",
+        "youtube":  "https://music.youtube.com/playlist?list=PLOrWiTjjJKwg",
+        "covers":  [
+                       "covers/wedpad-01.jpg",
+                       "covers/wedpad-02.jpg",
+                       "covers/wedpad-03.jpg",
+                       "covers/wedpad-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-string-lights",
         "emoji":  "🌙",
         "title":  "방 불 끄고 전구만 켜놓은 밤에 듣는 노래",
