@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-calendar-lastpage",
+        "emoji":  "🗓️",
+        "title":  "달력이 한 장 남은 12월 밤에 듣는 노래",
+        "desc":  "올해 마지막 달력 넘기며 듣는 9곡",
+        "date":  "2026-12-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4GCUMuevJjKByLoZhPFgp1",
+        "youtube":  "https://music.youtube.com/playlist?list=PLLNAiFSHRlCA",
+        "covers":  [
+                       "covers/lastpage-01.jpg",
+                       "covers/lastpage-02.jpg",
+                       "covers/lastpage-03.jpg",
+                       "covers/lastpage-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-yearend-gift-3",
         "emoji":  "🎁",
         "title":  "퇴근하고 연말 선물 고르는 저녁 노래",
