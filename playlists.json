@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-yearend-gift-3",
+        "emoji":  "🎁",
+        "title":  "퇴근하고 연말 선물 고르는 저녁 노래",
+        "desc":  "선물 포장지 고르는 것까지 설레는 캐롤 9곡",
+        "date":  "2026-12-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4f6hLtMelWPETbzqWrSkxN",
+        "youtube":  "https://music.youtube.com/playlist?list=PLFed-7GR4B2k",
+        "covers":  [
+                       "covers/yegift-01.jpg",
+                       "covers/yegift-02.jpg",
+                       "covers/yegift-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-send-or-not",
         "emoji":  "💬",
         "title":  "보낼까 말까 30분째 고민하는 밤에 듣는 노래",
