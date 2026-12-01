@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-send-or-not",
+        "emoji":  "💬",
+        "title":  "보낼까 말까 30분째 고민하는 밤에 듣는 노래",
+        "desc":  "연락할까 말까 고민되는 수요일 밤 9곡",
+        "date":  "2026-12-01",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/13eS2F8PdjdIoL91zHDjt5",
+        "youtube":  "https://music.youtube.com/playlist?list=PLAmstEjnuz5s",
+        "covers":  [
+                       "covers/sendornot-01.jpg",
+                       "covers/sendornot-02.jpg",
+                       "covers/sendornot-03.jpg",
+                       "covers/sendornot-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-yearend-groupchat",
         "emoji":  "🎤",
         "title":  "단톡방에 연말 모임 날짜 잡는 퇴근길 노래",
