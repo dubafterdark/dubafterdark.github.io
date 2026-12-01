@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-dec-first-carol",
+        "emoji":  "🎄",
+        "title":  "12월 되자마자 거리에 캐롤 들리는 퇴근길 노래",
+        "desc":  "12월 첫 퇴근길, 크리스마스까지 매일 듣는 캐롤 9곡",
+        "date":  "2026-12-01",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4lQ77jDoX5G9FQDzUmz3FO",
+        "youtube":  "https://music.youtube.com/playlist?list=PLGzsg3ARSpy4",
+        "covers":  [
+                       "covers/xmasfirst-01.jpg",
+                       "covers/xmasfirst-02.jpg",
+                       "covers/xmasfirst-03.jpg",
+                       "covers/xmasfirst-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-nov-last-night",
         "emoji":  "🌙",
         "title":  "11월 마지막 밤, 괜히 올해 돌아보게 되는 노래",
