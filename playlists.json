@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-yearend-groupchat",
+        "emoji":  "🎤",
+        "title":  "단톡방에 연말 모임 날짜 잡는 퇴근길 노래",
+        "desc":  "연말 모임 노래방에서 다 같이 떼창하는 9곡",
+        "date":  "2026-12-01",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1sF5rArYI7TsrzrK6wlomr",
+        "youtube":  "https://music.youtube.com/playlist?list=PLCiGIWuvQkY4",
+        "covers":  [
+                       "covers/yearend-01.jpg",
+                       "covers/yearend-02.jpg",
+                       "covers/yearend-03.jpg",
+                       "covers/yearend-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-longpadding",
         "emoji":  "☀️",
         "title":  "롱패딩 개시한 수요일 출근길 노래",
