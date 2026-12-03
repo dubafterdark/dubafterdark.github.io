@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-upbeat",
+        "emoji":  "☀️",
+        "title":  "금요일이라 출근길도 신나는 중",
+        "desc":  "금요일 출근길 텐션 올려주는 9곡",
+        "date":  "2026-12-04",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/70FS1z8A8uczwRihjAafwc",
+        "youtube":  "https://music.youtube.com/playlist?list=PLJCV1szlcoB0",
+        "covers":  [
+                       "covers/friup-01.jpg",
+                       "covers/friup-02.jpg",
+                       "covers/friup-03.jpg",
+                       "covers/friup-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-calendar-lastpage",
         "emoji":  "🗓️",
         "title":  "달력이 한 장 남은 12월 밤에 듣는 노래",
