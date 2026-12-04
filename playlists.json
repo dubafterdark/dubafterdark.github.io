@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-taxi-window",
+        "emoji":  "🌙",
+        "title":  "회식 끝나고 택시에서 창밖 보는 중",
+        "desc":  "택시 창밖 불빛 보며 듣는 9곡",
+        "date":  "2026-12-04",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0hDozftd1RXGLzbr5ART4j",
+        "youtube":  "https://music.youtube.com/playlist?list=PLINg3ak1ELl0",
+        "covers":  [
+                       "covers/taxi-01.jpg",
+                       "covers/taxi-02.jpg",
+                       "covers/taxi-03.jpg",
+                       "covers/taxi-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-solo-friday-3",
         "emoji":  "🌆",
         "title":  "불금인데 약속 없음, 오히려 좋아",
