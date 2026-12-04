@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-yearend-movie",
+        "emoji":  "🎬",
+        "title":  "이불 덮고 연말 영화 또 보는 중",
+        "desc":  "연말 영화 보는 밤 9곡",
+        "date":  "2026-12-04",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/41Zk8qN02tDNrQ3z270rgy",
+        "youtube":  "https://music.youtube.com/playlist?list=PLNg4EKmRqW4Q",
+        "covers":  [
+                       "covers/yemov-01.jpg",
+                       "covers/yemov-02.jpg",
+                       "covers/yemov-03.jpg",
+                       "covers/yemov-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-xmas-market",
         "emoji":  "🎄",
         "title":  "크리스마스 마켓 구경 가는 토요일 저녁",
