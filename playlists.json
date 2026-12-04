@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-solo-friday-3",
+        "emoji":  "🌆",
+        "title":  "불금인데 약속 없음, 오히려 좋아",
+        "desc":  "🆕 오늘의 3곡 · 혼자 보내는 불금 9곡",
+        "date":  "2026-12-04",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1B0LtjOgQPN7GfenUamRoi",
+        "youtube":  "https://music.youtube.com/playlist?list=PLA_TPxG3Vf4M",
+        "covers":  [
+                       "covers/solofri3-01.jpg",
+                       "covers/solofri3-02.jpg",
+                       "covers/solofri3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-upbeat",
         "emoji":  "☀️",
         "title":  "금요일이라 출근길도 신나는 중",
