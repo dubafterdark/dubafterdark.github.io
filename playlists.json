@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-xmas-market",
+        "emoji":  "🎄",
+        "title":  "크리스마스 마켓 구경 가는 토요일 저녁",
+        "desc":  "크리스마스 마켓 걸으며 듣는 9곡",
+        "date":  "2026-12-04",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1eVKBdPPeXLcWEtPycZvGT",
+        "youtube":  "https://music.youtube.com/playlist?list=PLOc20wDQuQKQ",
+        "covers":  [
+                       "covers/xmkt-01.jpg",
+                       "covers/xmkt-02.jpg",
+                       "covers/xmkt-03.jpg",
+                       "covers/xmkt-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-taxi-window",
         "emoji":  "🌙",
         "title":  "회식 끝나고 택시에서 창밖 보는 중",
