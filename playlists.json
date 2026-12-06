@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-showerout",
+        "emoji":  "🚿",
+        "title":  "월요일 밤, 샤워하고 나와서 듣는 노래",
+        "desc":  "월요일 밤 R\u0026B 9곡",
+        "date":  "2026-12-06",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/40Q4x3uYsiUeyBGFj8EXpE",
+        "youtube":  "https://music.youtube.com/playlist?list=PLF6t-30MM8Yg",
+        "covers":  [
+                       "covers/mshow-01.jpg",
+                       "covers/mshow-02.jpg",
+                       "covers/mshow-03.jpg",
+                       "covers/mshow-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-snowsky",
         "emoji":  "❄️",
         "title":  "눈 올 것 같은 하늘 보면서 퇴근하는 월요일",
