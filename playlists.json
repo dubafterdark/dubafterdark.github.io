@@ -16,22 +16,6 @@
                    ]
     },
     {
-        "id":  "playlist-sun-couch",
-        "emoji":  "🛋️",
-        "title":  "일요일 저녁, 집에서 뒹굴거리며 듣는 노래",
-        "desc":  "일요일 저녁 집에서 듣는 9곡",
-        "date":  "2026-12-06",
-        "post":  "",
-        "spotify":  "https://open.spotify.com/playlist/3RfKbuEWXJ6RMwDqQWPIB3",
-        "youtube":  "https://music.youtube.com/playlist?list=PLcu9hVxIcbTQ",
-        "covers":  [
-                       "covers/scouch-01.jpg",
-                       "covers/scouch-02.jpg",
-                       "covers/scouch-03.jpg",
-                       "covers/scouch-04.jpg"
-                   ]
-    },
-    {
         "id":  "playlist-sat-yearend-movie",
         "emoji":  "🎬",
         "title":  "이불 덮고 연말 영화 또 보는 중",
