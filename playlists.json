@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-snowsky",
+        "emoji":  "❄️",
+        "title":  "눈 올 것 같은 하늘 보면서 퇴근하는 월요일",
+        "desc":  "월요일 퇴근길 9곡",
+        "date":  "2026-12-06",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0uTjlyMGkVQWLRWcrHuj8v",
+        "youtube":  "https://music.youtube.com/playlist?list=PLO54v9zYSWVk",
+        "covers":  [
+                       "covers/msnow-01.jpg",
+                       "covers/msnow-02.jpg",
+                       "covers/msnow-03.jpg",
+                       "covers/msnow-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-dec-wake",
         "emoji":  "☀️",
         "title":  "12월 둘째 월요일, 억지로 텐션 올리는 출근길",
