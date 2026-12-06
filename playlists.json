@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-mondayeve",
+        "emoji":  "🌙",
+        "title":  "일요일 밤, 내일이 월요일이라 잠 못 드는 사람",
+        "desc":  "일요일 밤 잠 안 올 때 9곡",
+        "date":  "2026-12-06",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4VhfQukEK4ThfociRg7NUR",
+        "youtube":  "https://music.youtube.com/playlist?list=PLcJ60UK78omg",
+        "covers":  [
+                       "covers/smon-01.jpg",
+                       "covers/smon-02.jpg",
+                       "covers/smon-03.jpg",
+                       "covers/smon-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-couch",
         "emoji":  "🛋️",
         "title":  "일요일 저녁, 집에서 뒹굴거리며 듣는 노래",
