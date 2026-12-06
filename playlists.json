@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-dec-wake",
+        "emoji":  "☀️",
+        "title":  "12월 둘째 월요일, 억지로 텐션 올리는 출근길",
+        "desc":  "월요일 출근길 텐션 업 9곡",
+        "date":  "2026-12-06",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/5gODw2MKAYLrf0zj5Vld5O",
+        "youtube":  "https://music.youtube.com/playlist?list=PLZEhXM03Xdhs",
+        "covers":  [
+                       "covers/mdw-01.jpg",
+                       "covers/mdw-02.jpg",
+                       "covers/mdw-03.jpg",
+                       "covers/mdw-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-mondayeve",
         "emoji":  "🌙",
         "title":  "일요일 밤, 내일이 월요일이라 잠 못 드는 사람",
