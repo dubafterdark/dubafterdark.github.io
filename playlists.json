@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-tue-tree-lights",
+        "emoji":  "🎄",
+        "title":  "트리 전구만 켜놓은 화요일 밤",
+        "desc":  "화요일 밤 잔잔한 팝 9곡",
+        "date":  "2026-12-07",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1wjUUmHpLl1lyGEB7vJdbL",
+        "youtube":  "https://music.youtube.com/playlist?list=PLbJQKmkq7-gw",
+        "covers":  [
+                       "covers/ttree-01.jpg",
+                       "covers/ttree-02.jpg",
+                       "covers/ttree-03.jpg",
+                       "covers/ttree-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-kpop-home",
         "emoji":  "🎧",
         "title":  "화요일 퇴근길, 칼바람 맞으며 듣는 K-POP",
