@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-tue-kpop-home",
+        "emoji":  "🎧",
+        "title":  "화요일 퇴근길, 칼바람 맞으며 듣는 K-POP",
+        "desc":  "화요일 퇴근길 K-POP 9곡",
+        "date":  "2026-12-07",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0vimDTl6ziNCyNf6zdbFjH",
+        "youtube":  "https://music.youtube.com/playlist?list=PLbtISlFT2kWM",
+        "covers":  [
+                       "covers/tkp-01.jpg",
+                       "covers/tkp-02.jpg",
+                       "covers/tkp-03.jpg",
+                       "covers/tkp-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-showerout",
         "emoji":  "🚿",
         "title":  "월요일 밤, 샤워하고 나와서 듣는 노래",
