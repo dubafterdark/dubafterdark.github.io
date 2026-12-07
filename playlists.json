@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-guitar-start",
+        "emoji":  "🎸",
+        "title":  "수요일 아침, 기타 소리로 시동 거는 출근길",
+        "desc":  "수요일 출근길 락 9곡",
+        "date":  "2026-12-07",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1ANMLVRE6h3nUwJqfvmx9L",
+        "youtube":  "https://music.youtube.com/playlist?list=PLEBN4utNhb7U",
+        "covers":  [
+                       "covers/wgt-01.jpg",
+                       "covers/wgt-02.jpg",
+                       "covers/wgt-03.jpg",
+                       "covers/wgt-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-tree-lights",
         "emoji":  "🎄",
         "title":  "트리 전구만 켜놓은 화요일 밤",
