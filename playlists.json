@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-80s-drive",
+        "emoji":  "🌃",
+        "title":  "목요일 밤, 불 꺼진 도로 위 80년대 드라이브",
+        "desc":  "목요일 밤 80년대 드라이브 9곡",
+        "date":  "2026-12-09",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3v9u9Y2sgW1cNVKzRqJeJ7",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tdrv-01.jpg",
+                       "covers/tdrv-02.jpg",
+                       "covers/tdrv-03.jpg",
+                       "covers/tdrv-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-band-home",
         "emoji":  "🎸",
         "title":  "목요일 퇴근길, 하루만 더 버티면 되는 밴드 노래",
