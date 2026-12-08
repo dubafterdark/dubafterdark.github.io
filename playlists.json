@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-tea-acoustic",
+        "emoji":  "🍵",
+        "title":  "수요일 밤, 따뜻한 차 한 잔이랑 듣는 어쿠스틱",
+        "desc":  "수요일 밤 어쿠스틱 9곡",
+        "date":  "2026-12-09",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4VrYOCdPb1ZMtwcwC4GT6Q",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wtea-01.jpg",
+                       "covers/wtea-02.jpg",
+                       "covers/wtea-03.jpg",
+                       "covers/wtea-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-2000s-home",
         "emoji":  "🎧",
         "title":  "수요일 퇴근길, 반 넘긴 기념으로 듣는 2000년대 팝",
