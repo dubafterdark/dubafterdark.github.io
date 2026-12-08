@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-2000s-home",
+        "emoji":  "🎧",
+        "title":  "수요일 퇴근길, 반 넘긴 기념으로 듣는 2000년대 팝",
+        "desc":  "수요일 퇴근길 2000년대 팝 9곡",
+        "date":  "2026-12-09",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3KH7GudEBBzqQ5dZEcJQgG",
+        "youtube":  "https://music.youtube.com/playlist?list=PLDtR9rlfEebI",
+        "covers":  [
+                       "covers/w2k-01.jpg",
+                       "covers/w2k-02.jpg",
+                       "covers/w2k-03.jpg",
+                       "covers/w2k-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-guitar-start",
         "emoji":  "🎸",
         "title":  "수요일 아침, 기타 소리로 시동 거는 출근길",
