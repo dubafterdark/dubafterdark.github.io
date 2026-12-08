@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-band-home",
+        "emoji":  "🎸",
+        "title":  "목요일 퇴근길, 하루만 더 버티면 되는 밴드 노래",
+        "desc":  "목요일 퇴근길 밴드 9곡",
+        "date":  "2026-12-09",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/47WbChKsdWsWihBCo1iJFH",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tband-01.jpg",
+                       "covers/tband-02.jpg",
+                       "covers/tband-03.jpg",
+                       "covers/tband-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-tea-acoustic",
         "emoji":  "🍵",
         "title":  "수요일 밤, 따뜻한 차 한 잔이랑 듣는 어쿠스틱",
