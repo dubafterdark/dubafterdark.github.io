@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-fri-logout-3",
+        "emoji":  "🔊",
+        "title":  "금요일 퇴근길, 로그아웃하고 볼륨 올리는 K-POP",
+        "desc":  "금요일 퇴근길 K-POP 9곡",
+        "date":  "2026-12-10",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2w6j3aa1CB7HmTqJArTeXl",
+        "youtube":  "",
+        "covers":  [
+                       "covers/flo3-01.jpg",
+                       "covers/flo3-02.jpg",
+                       "covers/flo3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-morning-almost",
         "emoji":  "☀️",
         "title":  "금요일 아침, 오늘만 버티면 주말인 출근길",
