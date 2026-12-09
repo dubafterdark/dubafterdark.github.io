@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-morning-almost",
+        "emoji":  "☀️",
+        "title":  "금요일 아침, 오늘만 버티면 주말인 출근길",
+        "desc":  "금요일 출근길 9곡",
+        "date":  "2026-12-10",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4CWUpQk3vvqI37VX8DBEBw",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fam-01.jpg",
+                       "covers/fam-02.jpg",
+                       "covers/fam-03.jpg",
+                       "covers/fam-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-80s-drive",
         "emoji":  "🌃",
         "title":  "목요일 밤, 불 꺼진 도로 위 80년대 드라이브",
