@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-night-beer",
+        "emoji":  "🍺",
+        "title":  "금요일 밤, 맥주 한 캔 따고 듣는 R\u0026B",
+        "desc":  "금요일 밤 R\u0026B 9곡",
+        "date":  "2026-12-10",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2KKRDwpua0yIse5P2YzmV3",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fnb-01.jpg",
+                       "covers/fnb-02.jpg",
+                       "covers/fnb-03.jpg",
+                       "covers/fnb-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-logout-3",
         "emoji":  "🔊",
         "title":  "금요일 퇴근길, 로그아웃하고 볼륨 올리는 K-POP",
