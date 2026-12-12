@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-photo-album",
+        "emoji":  "📷",
+        "title":  "일요일 밤, 올해 사진첩 넘기면서 듣는 노래",
+        "desc":  "사진첩 넘기면서 9곡",
+        "date":  "2026-12-12",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1TaIueb72fm0tCoYIIbGDk",
+        "youtube":  "",
+        "covers":  [
+                       "covers/spa-01.jpg",
+                       "covers/spa-02.jpg",
+                       "covers/spa-03.jpg",
+                       "covers/spa-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-tree-up",
         "emoji":  "🎄",
         "title":  "일요일 저녁, 크리스마스 트리 꺼내면서 듣는 캐롤",
