@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-tree-up",
+        "emoji":  "🎄",
+        "title":  "일요일 저녁, 크리스마스 트리 꺼내면서 듣는 캐롤",
+        "desc":  "트리 꾸미면서 9곡",
+        "date":  "2026-12-12",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6wh3YZf28EbrCeKkAN86N7",
+        "youtube":  "",
+        "covers":  [
+                       "covers/stu-01.jpg",
+                       "covers/stu-02.jpg",
+                       "covers/stu-03.jpg",
+                       "covers/stu-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-yearend-home",
         "emoji":  "🌙",
         "title":  "연말 모임 끝나고, 혼자 집 가는 밤에 듣는 노래",
