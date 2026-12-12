@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-yearend-home",
+        "emoji":  "🌙",
+        "title":  "연말 모임 끝나고, 혼자 집 가는 밤에 듣는 노래",
+        "desc":  "연말 모임 끝나고 9곡",
+        "date":  "2026-12-12",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/418oKfSIc82MsRHsJSjWRT",
+        "youtube":  "",
+        "covers":  [
+                       "covers/syh-01.jpg",
+                       "covers/syh-02.jpg",
+                       "covers/syh-03.jpg",
+                       "covers/syh-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-night-beer",
         "emoji":  "🍺",
         "title":  "금요일 밤, 맥주 한 캔 따고 듣는 R\u0026B",
