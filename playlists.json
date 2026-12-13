@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-2010s-start",
+        "emoji":  "☀️",
+        "title":  "월요일 아침, 2010년대 팝으로 시동 거는 출근길",
+        "desc":  "월요일 출근길 9곡",
+        "date":  "2026-12-14",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3zkGTBpGlpWlE7iROZ4BPv",
+        "youtube":  "",
+        "covers":  [
+                       "covers/mts-01.jpg",
+                       "covers/mts-02.jpg",
+                       "covers/mts-03.jpg",
+                       "covers/mts-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-photo-album",
         "emoji":  "📷",
         "title":  "일요일 밤, 올해 사진첩 넘기면서 듣는 노래",
