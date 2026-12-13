@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-tue-coin-ballad",
+        "emoji":  "🎤",
+        "title":  "화요일 밤, 혼자 코인노래방 가고 싶은 발라드",
+        "desc":  "혼코노 발라드 9곡",
+        "date":  "2026-12-14",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tcb-01.jpg",
+                       "covers/tcb-02.jpg",
+                       "covers/tcb-03.jpg",
+                       "covers/tcb-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-kpop-3",
         "emoji":  "🔥",
         "title":  "화요일 퇴근길, 금요일 텐션 필요한 K-POP",
