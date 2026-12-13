@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-tue-kpop-3",
+        "emoji":  "🔥",
+        "title":  "화요일 퇴근길, 금요일 텐션 필요한 K-POP",
+        "desc":  "화요일 퇴근길 K-POP 3곡",
+        "date":  "2026-12-14",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tk3-01.jpg",
+                       "covers/tk3-02.jpg",
+                       "covers/tk3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-bed-indie",
         "emoji":  "🌙",
         "title":  "월요일 밤, 불 끄고 누워서 듣는 인디",
