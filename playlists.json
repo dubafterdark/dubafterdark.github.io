@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-bed-indie",
+        "emoji":  "🌙",
+        "title":  "월요일 밤, 불 끄고 누워서 듣는 인디",
+        "desc":  "불 끄고 듣는 인디 9곡",
+        "date":  "2026-12-14",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/",
+        "youtube":  "",
+        "covers":  [
+                       "covers/mbi-01.jpg",
+                       "covers/mbi-02.jpg",
+                       "covers/mbi-03.jpg",
+                       "covers/mbi-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-kpop-subway",
         "emoji":  "🎤",
         "title":  "월요일 퇴근길, 지하철에서 몰래 따라 부르는 K-POP",
