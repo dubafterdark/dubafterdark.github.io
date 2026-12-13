@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-kpop-subway",
+        "emoji":  "🎤",
+        "title":  "월요일 퇴근길, 지하철에서 몰래 따라 부르는 K-POP",
+        "desc":  "월요일 퇴근길 K-POP 9곡",
+        "date":  "2026-12-14",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/",
+        "youtube":  "",
+        "covers":  [
+                       "covers/mks-01.jpg",
+                       "covers/mks-02.jpg",
+                       "covers/mks-03.jpg",
+                       "covers/mks-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-2010s-start",
         "emoji":  "☀️",
         "title":  "월요일 아침, 2010년대 팝으로 시동 거는 출근길",
