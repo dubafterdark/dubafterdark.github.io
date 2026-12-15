@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-first-snow",
+        "emoji":  "❄️",
+        "title":  "수요일 밤, 첫눈 올까 봐 창밖 보면서 듣는 노래",
+        "desc":  "첫눈 기다리며 듣는 9곡",
+        "date":  "2026-12-15",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1y4GCH4zWRqBj15gVzTMw4",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wfs-01.jpg",
+                       "covers/wfs-02.jpg",
+                       "covers/wfs-03.jpg",
+                       "covers/wfs-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-krnb-home",
         "emoji":  "🌆",
         "title":  "수요일 퇴근길, 반 버틴 나한테 주는 K-R\u0026B",
