@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-krnb-home",
+        "emoji":  "🌆",
+        "title":  "수요일 퇴근길, 반 버틴 나한테 주는 K-R\u0026B",
+        "desc":  "수요일 퇴근길 K-R\u0026B 9곡",
+        "date":  "2026-12-15",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/7glIqKUL3xebifn8INxgDZ",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wkr-01.jpg",
+                       "covers/wkr-02.jpg",
+                       "covers/wkr-03.jpg",
+                       "covers/wkr-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-earphone-morning",
         "emoji":  "☀️",
         "title":  "수요일 아침, 이어폰 꽂으면 기분 좋아지는 출근길 팝",
