@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-earphone-morning",
+        "emoji":  "☀️",
+        "title":  "수요일 아침, 이어폰 꽂으면 기분 좋아지는 출근길 팝",
+        "desc":  "수요일 출근길 팝 9곡",
+        "date":  "2026-12-15",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3QnaBsD3ja9tALloGRGsbH",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wem-01.jpg",
+                       "covers/wem-02.jpg",
+                       "covers/wem-03.jpg",
+                       "covers/wem-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-coin-ballad",
         "emoji":  "🎤",
         "title":  "화요일 밤, 혼자 코인노래방 가고 싶은 발라드",
