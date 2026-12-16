@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-jazz-night",
+        "emoji":  "🎷",
+        "title":  "목요일 밤, 불 끄고 방을 재즈바로 만드는 노래",
+        "desc":  "불 끄고 듣는 재즈 9곡",
+        "date":  "2026-12-17",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/78tuLr74XtgVloaMkhthm6",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tjz-01.jpg",
+                       "covers/tjz-02.jpg",
+                       "covers/tjz-03.jpg",
+                       "covers/tjz-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-khiphop-3",
         "emoji":  "🥄",
         "title":  "목요일 퇴근길, 국힙 한 스푼 vol.2",
