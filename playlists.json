@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-thu-khiphop-3",
+        "emoji":  "🥄",
+        "title":  "목요일 퇴근길, 국힙 한 스푼 vol.2",
+        "desc":  "목요일 퇴근길 국힙 3곡 (플리 9곡)",
+        "date":  "2026-12-17",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/5PXoClI4164Nw0gnU4XSx3",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tkh-01.jpg",
+                       "covers/tkh-02.jpg",
+                       "covers/tkh-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-first-snow",
         "emoji":  "❄️",
         "title":  "수요일 밤, 첫눈 올까 봐 창밖 보면서 듣는 노래",
