@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-2000s-noraebang",
+        "emoji":  "🎤",
+        "title":  "금요일 연말 회식, 2차 노래방에서 무조건 터지는 2000년대 K-POP",
+        "desc":  "2차 노래방 K-POP 9곡",
+        "date":  "2026-12-17",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2Xeb3hCGsTaWSqD0ta2BjB",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fnb-01.jpg",
+                       "covers/fnb-02.jpg",
+                       "covers/fnb-03.jpg",
+                       "covers/fnb-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-xmas-week-morning",
         "emoji":  "🎄",
         "title":  "크리스마스 딱 일주일 전, 금요일 출근길 캐롤",
