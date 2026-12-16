@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-citypop-xmas-drive",
+        "emoji":  "🌃",
+        "title":  "금요일 밤, 크리스마스 일루미네이션 보러 가는 시티팝 드라이브",
+        "desc":  "금요일 밤 시티팝 9곡",
+        "date":  "2026-12-17",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/68UPqqsQJfIVyWHMoOa5rp",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fcd-01.jpg",
+                       "covers/fcd-02.jpg",
+                       "covers/fcd-03.jpg",
+                       "covers/fcd-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-2000s-noraebang",
         "emoji":  "🎤",
         "title":  "금요일 연말 회식, 2차 노래방에서 무조건 터지는 2000년대 K-POP",
