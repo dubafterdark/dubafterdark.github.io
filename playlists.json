@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-xmas-week-morning",
+        "emoji":  "🎄",
+        "title":  "크리스마스 딱 일주일 전, 금요일 출근길 캐롤",
+        "desc":  "금요일 출근길 캐롤 9곡",
+        "date":  "2026-12-17",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1VQYNkPrf92kGVV7tsx5hD",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fxm-01.jpg",
+                       "covers/fxm-02.jpg",
+                       "covers/fxm-03.jpg",
+                       "covers/fxm-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-jazz-night",
         "emoji":  "🎷",
         "title":  "목요일 밤, 불 끄고 방을 재즈바로 만드는 노래",
