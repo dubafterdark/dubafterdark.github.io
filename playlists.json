@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-homeparty-disco",
+        "emoji":  "🪩",
+        "title":  "토요일 저녁, 연말 홈파티 친구들 오기 전에 트는 디스코",
+        "desc":  "연말 홈파티 디스코 9곡",
+        "date":  "2026-12-18",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3jtlLWplzzxfWpDMMyzeul",
+        "youtube":  "",
+        "covers":  [
+                       "covers/shp-01.jpg",
+                       "covers/shp-02.jpg",
+                       "covers/shp-03.jpg",
+                       "covers/shp-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-citypop-xmas-drive",
         "emoji":  "🌃",
         "title":  "금요일 밤, 크리스마스 일루미네이션 보러 가는 시티팝 드라이브",
