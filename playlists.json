@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-taxi-2000s-ballad",
+        "emoji":  "🚕",
+        "title":  "토요일 밤, 연말 모임 끝나고 혼자 택시 타고 가는 길",
+        "desc":  "택시에서 듣는 2000년대 발라드 9곡",
+        "date":  "2026-12-18",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/5MY8wwEAeMNPuKwgNo2wiX",
+        "youtube":  "",
+        "covers":  [
+                       "covers/stx-01.jpg",
+                       "covers/stx-02.jpg",
+                       "covers/stx-03.jpg",
+                       "covers/stx-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-homeparty-disco",
         "emoji":  "🪩",
         "title":  "토요일 저녁, 연말 홈파티 친구들 오기 전에 트는 디스코",
