@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-90s-rnb-night",
+        "emoji":  "🕯️",
+        "title":  "월요일 밤, 크리스마스 앞두고 괜히 혼자 듣는 90년대 R\u0026B",
+        "desc":  "혼자 듣는 90년대 R\u0026B 9곡",
+        "date":  "2026-12-21",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0OVyUPXIrW990XDR5efKcU",
+        "youtube":  "",
+        "covers":  [
+                       "covers/mrn-01.jpg",
+                       "covers/mrn-02.jpg",
+                       "covers/mrn-03.jpg",
+                       "covers/mrn-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-2000s-idol-commute",
         "emoji":  "🎧",
         "title":  "월요일 퇴근길, 이어폰 끼고 혼자 떼창하는 2000년대 아이돌",
