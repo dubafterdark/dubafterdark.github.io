@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-tue-xmas-d3-3",
+        "emoji":  "🎄",
+        "title":  "크리스마스 D-3, 퇴근길부터 캐롤 모드",
+        "desc":  "퇴근길 캐롤 3곡 (플리 9곡)",
+        "date":  "2026-12-21",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3Ln4uiizPtDNKznJPkbdbG",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tx3-01.jpg",
+                       "covers/tx3-02.jpg",
+                       "covers/tx3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-90s-rnb-night",
         "emoji":  "🕯️",
         "title":  "월요일 밤, 크리스마스 앞두고 괜히 혼자 듣는 90년대 R\u0026B",
