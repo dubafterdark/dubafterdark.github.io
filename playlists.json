@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-tue-bossa-night",
+        "emoji":  "🌴",
+        "title":  "화요일 밤, 창밖은 영하인데 방 안은 보사노바",
+        "desc":  "겨울밤 보사노바 9곡",
+        "date":  "2026-12-21",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2qyoCA4EjnhhKkTnxXxvH0",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tbn-01.jpg",
+                       "covers/tbn-02.jpg",
+                       "covers/tbn-03.jpg",
+                       "covers/tbn-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-xmas-d3-3",
         "emoji":  "🎄",
         "title":  "크리스마스 D-3, 퇴근길부터 캐롤 모드",
