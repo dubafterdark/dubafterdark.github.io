@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-90s-gift-wrap",
+        "emoji":  "🎀",
+        "title":  "이브 전날 밤, 선물 포장하면서 듣는 90년대 러브송",
+        "desc":  "90년대 러브송 9곡",
+        "date":  "2026-12-22",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2V7yxKs8BgCJm3RpouC07d",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wgw-01.jpg",
+                       "covers/wgw-02.jpg",
+                       "covers/wgw-03.jpg",
+                       "covers/wgw-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-kxmas-3",
         "emoji":  "🎁",
         "title":  "이브 전날 퇴근길, K-크리스마스 노래",
