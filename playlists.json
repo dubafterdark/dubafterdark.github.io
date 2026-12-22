@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-wed-kxmas-3",
+        "emoji":  "🎁",
+        "title":  "이브 전날 퇴근길, K-크리스마스 노래",
+        "desc":  "한국 크리스마스 노래 3곡 (플리 9곡)",
+        "date":  "2026-12-22",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0QgQmlUCoSxYOLU6AnUq2N",
+        "youtube":  "",
+        "covers":  [
+                       "covers/kx3-01.jpg",
+                       "covers/kx3-02.jpg",
+                       "covers/kx3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-80s-wakeup",
         "emoji":  "⏰",
         "title":  "수요일 아침, 내일이 이브라서 벌떡 일어나는 80년대 팝",
