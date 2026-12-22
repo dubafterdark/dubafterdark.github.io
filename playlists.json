@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-80s-wakeup",
+        "emoji":  "⏰",
+        "title":  "수요일 아침, 내일이 이브라서 벌떡 일어나는 80년대 팝",
+        "desc":  "출근 준비 80년대 팝 9곡",
+        "date":  "2026-12-22",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/5E94twiTPD0g1UuWPOQ9nz",
+        "youtube":  "",
+        "covers":  [
+                       "covers/w8w-01.jpg",
+                       "covers/w8w-02.jpg",
+                       "covers/w8w-03.jpg",
+                       "covers/w8w-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-bossa-night",
         "emoji":  "🌴",
         "title":  "화요일 밤, 창밖은 영하인데 방 안은 보사노바",
