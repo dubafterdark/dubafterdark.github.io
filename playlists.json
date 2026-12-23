@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-eve-date",
+        "emoji":  "🎄",
+        "title":  "크리스마스이브 저녁, 약속 가는 길에 듣는 캐롤",
+        "desc":  "약속 가는 길 캐롤 9곡",
+        "date":  "2026-12-23",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1z0KUBphsRR1UcIT8Ml5xF",
+        "youtube":  "",
+        "covers":  [
+                       "covers/evd-01.jpg",
+                       "covers/evd-02.jpg",
+                       "covers/evd-03.jpg",
+                       "covers/evd-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-90s-gift-wrap",
         "emoji":  "🎀",
         "title":  "이브 전날 밤, 선물 포장하면서 듣는 90년대 러브송",
