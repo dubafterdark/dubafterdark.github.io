@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-eve-home-80s",
+        "emoji":  "🕯️",
+        "title":  "크리스마스이브 밤, 트리 불만 켜놓고 듣는 80년대 발라드",
+        "desc":  "80년대 발라드 9곡",
+        "date":  "2026-12-23",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2RAHmc59nncoLdSGSy8SZb",
+        "youtube":  "",
+        "covers":  [
+                       "covers/evh-01.jpg",
+                       "covers/evh-02.jpg",
+                       "covers/evh-03.jpg",
+                       "covers/evh-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-eve-date",
         "emoji":  "🎄",
         "title":  "크리스마스이브 저녁, 약속 가는 길에 듣는 캐롤",
