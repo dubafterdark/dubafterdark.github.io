@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-goingout-2010s",
+        "emoji":  "💄",
+        "title":  "토요일 저녁, 크리스마스 끝나고 연휴 첫 외출 준비하는 2010년대 댄스팝",
+        "desc":  "외출 준비 댄스팝 9곡",
+        "date":  "2026-12-25",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/4jiQGR329M63XoYFbnda8v",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sgo-01.jpg",
+                       "covers/sgo-02.jpg",
+                       "covers/sgo-03.jpg",
+                       "covers/sgo-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-xmasnight-soul",
         "emoji":  "🕯️",
         "title":  "크리스마스 밤, 케이크 남았고 캐롤도 남은 밤에 듣는 소울",
