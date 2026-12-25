@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-eve-latin",
+        "emoji":  "💃",
+        "title":  "일요일 저녁, 저녁 차리다가 어깨춤 추게 되는 라틴팝",
+        "desc":  "저녁 차리며 라틴팝 9곡",
+        "date":  "2026-12-25",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1xmI3ZJ1GWz64tCszIVTit",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sel-01.jpg",
+                       "covers/sel-02.jpg",
+                       "covers/sel-03.jpg",
+                       "covers/sel-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-night-drive-80s",
         "emoji":  "🚗",
         "title":  "토요일 밤, 연휴 한복판 혼자 차 안에서 떼창하는 80년대 파워 발라드",
