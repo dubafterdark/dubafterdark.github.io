@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-latenight-rnb",
+        "emoji":  "🍜",
+        "title":  "토요일 밤, 야식 시켜놓고 배달 기다리면서 듣는 R\u0026B",
+        "desc":  "야식 기다리며 R\u0026B 9곡",
+        "date":  "2026-12-25",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1A7njsLrMtslXavzmPFh3d",
+        "youtube":  "",
+        "covers":  [
+                       "covers/slr-01.jpg",
+                       "covers/slr-02.jpg",
+                       "covers/slr-03.jpg",
+                       "covers/slr-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-goingout-2010s",
         "emoji":  "💄",
         "title":  "토요일 저녁, 크리스마스 끝나고 연휴 첫 외출 준비하는 2010년대 댄스팝",
