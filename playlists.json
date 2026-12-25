@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sat-night-drive-80s",
+        "emoji":  "🚗",
+        "title":  "토요일 밤, 연휴 한복판 혼자 차 안에서 떼창하는 80년대 파워 발라드",
+        "desc":  "80년대 파워 발라드 9곡",
+        "date":  "2026-12-25",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0f6w6bA3Uh65PreXdMSFSI",
+        "youtube":  "",
+        "covers":  [
+                       "covers/snd-01.jpg",
+                       "covers/snd-02.jpg",
+                       "covers/snd-03.jpg",
+                       "covers/snd-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-latenight-rnb",
         "emoji":  "🍜",
         "title":  "토요일 밤, 야식 시켜놓고 배달 기다리면서 듣는 R\u0026B",
