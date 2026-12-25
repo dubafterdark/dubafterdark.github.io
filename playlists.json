@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-xmasnight-soul",
+        "emoji":  "🕯️",
+        "title":  "크리스마스 밤, 케이크 남았고 캐롤도 남은 밤에 듣는 소울",
+        "desc":  "R\u0026B 소울 캐롤 9곡",
+        "date":  "2026-12-25",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/3A4cvgoiACI9WdtNcHqGDS",
+        "youtube":  "",
+        "covers":  [
+                       "covers/xns-01.jpg",
+                       "covers/xns-02.jpg",
+                       "covers/xns-03.jpg",
+                       "covers/xns-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-eve-home-80s",
         "emoji":  "🕯️",
         "title":  "크리스마스이브 밤, 트리 불만 켜놓고 듣는 80년대 발라드",
