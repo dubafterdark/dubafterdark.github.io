@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-tue-eve-nosing1",
+        "emoji":  "🤐",
+        "title":  "따라 부르면 지는 플리 #1, 2000년대 K-POP",
+        "desc":  "2000년대 떼창 K-POP 9곡",
+        "date":  "2026-12-28",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2eec1xKF0Pzf7dlZj2VIYo",
+        "youtube":  "",
+        "covers":  [
+                       "covers/ns1-01.jpg",
+                       "covers/ns1-02.jpg",
+                       "covers/ns1-03.jpg",
+                       "covers/ns1-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-night-jband",
         "emoji":  "🎧",
         "title":  "화요일 밤, 집 앞에서 한 곡만 더 듣다 들어가는 일본 밴드 노래",
