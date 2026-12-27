@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-anime-wake",
+        "emoji":  "⏰",
+        "title":  "월요일 아침, 알람 대신 벌떡 일어나는 애니 오프닝",
+        "desc":  "애니 오프닝 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2Lm9lrGCT6rriEg8ikiVeA",
+        "youtube":  "",
+        "covers":  [
+                       "covers/maw-01.jpg",
+                       "covers/maw-02.jpg",
+                       "covers/maw-03.jpg",
+                       "covers/maw-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-night-jband",
         "emoji":  "🌙",
         "title":  "일요일 밤, 자기 싫어서 이어폰 끼고 듣는 일본 밴드 노래",
