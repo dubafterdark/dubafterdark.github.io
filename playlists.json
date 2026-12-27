@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-eve-latin",
+        "emoji":  "💃",
+        "title":  "월요일 저녁, 퇴근하고 요리하다가 어깨춤 추게 되는 라틴팝",
+        "desc":  "저녁 차리며 라틴팝 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/1xmI3ZJ1GWz64tCszIVTit",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sel-01.jpg",
+                       "covers/sel-02.jpg",
+                       "covers/sel-03.jpg",
+                       "covers/sel-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-anime-wake",
         "emoji":  "⏰",
         "title":  "월요일 아침, 알람 대신 벌떡 일어나는 애니 오프닝",
