@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-night-jsnow",
+        "emoji":  "❄️",
+        "title":  "눈 내리는 밤, 첫 소절부터 겨울인 일본 밴드 노래",
+        "desc":  "눈 오는 밤 일본 밴드 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/7qDAInfcE5qHk1OtFLzPBi",
+        "youtube":  "",
+        "covers":  [
+                       "covers/snw-01.jpg",
+                       "covers/snw-02.jpg",
+                       "covers/snw-03.jpg",
+                       "covers/snw-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-night-jband",
         "emoji":  "❄️",
         "title":  "눈 오는 일요일 밤, 창밖 보면서 듣는 일본 밴드 노래",
