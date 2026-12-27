@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-night-jband",
+        "emoji":  "❄️",
+        "title":  "눈 오는 일요일 밤, 창밖 보면서 듣는 일본 밴드 노래",
+        "desc":  "눈 오는 밤 일본 밴드 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6pES6HfIfstlsXMPzIjHz6",
+        "youtube":  "",
+        "covers":  [
+                       "covers/snj-01.jpg",
+                       "covers/snj-02.jpg",
+                       "covers/snj-03.jpg",
+                       "covers/snj-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-night-kballad",
         "emoji":  "🌙",
         "title":  "월요일 밤, 하루 버티고 이불 속에서 듣는 2000년대 한국 발라드",
@@ -45,22 +61,6 @@
                        "covers/maw-02.jpg",
                        "covers/maw-03.jpg",
                        "covers/maw-04.jpg"
-                   ]
-    },
-    {
-        "id":  "playlist-sun-night-jband",
-        "emoji":  "🌙",
-        "title":  "일요일 밤, 자기 싫어서 이어폰 끼고 듣는 일본 밴드 노래",
-        "desc":  "새벽 감성 일본 밴드 9곡",
-        "date":  "2026-12-27",
-        "post":  "",
-        "spotify":  "https://open.spotify.com/playlist/6pES6HfIfstlsXMPzIjHz6",
-        "youtube":  "",
-        "covers":  [
-                       "covers/snj-01.jpg",
-                       "covers/snj-02.jpg",
-                       "covers/snj-03.jpg",
-                       "covers/snj-04.jpg"
                    ]
     },
     {
