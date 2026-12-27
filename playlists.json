@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-eve-jband",
+        "emoji":  "🎸",
+        "title":  "일요일 저녁, 방에서 혼자 뛰노는 일본 밴드 노래",
+        "desc":  "일본 밴드 노래 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0F3nXNRyuvABQdplccqQaI",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sej-01.jpg",
+                       "covers/sej-02.jpg",
+                       "covers/sej-03.jpg",
+                       "covers/sej-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sat-night-drive-80s",
         "emoji":  "🚗",
         "title":  "토요일 밤, 연휴 한복판 혼자 차 안에서 떼창하는 80년대 파워 발라드",
