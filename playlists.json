@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-night-kballad",
+        "emoji":  "🌙",
+        "title":  "월요일 밤, 하루 버티고 이불 속에서 듣는 2000년대 한국 발라드",
+        "desc":  "2000년대 발라드 9곡",
+        "date":  "2026-12-27",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/7vWbVxEjpkCofUXDez4thB",
+        "youtube":  "",
+        "covers":  [
+                       "covers/snk-01.jpg",
+                       "covers/snk-02.jpg",
+                       "covers/snk-03.jpg",
+                       "covers/snk-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-eve-latin",
         "emoji":  "💃",
         "title":  "월요일 저녁, 퇴근하고 요리하다가 어깨춤 추게 되는 라틴팝",
