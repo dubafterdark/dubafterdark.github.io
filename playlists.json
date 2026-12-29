@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-eve-nosing2",
+        "emoji":  "🤐",
+        "title":  "따라 부르면 지는 플리 #2, 국힙 떼창",
+        "desc":  "국힙 떼창 9곡",
+        "date":  "2026-12-30",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/7dQbqfYLxoEXCnzxCqRRJR",
+        "youtube":  "",
+        "covers":  [
+                       "covers/ns2-01.jpg",
+                       "covers/ns2-02.jpg",
+                       "covers/ns2-03.jpg",
+                       "covers/ns2-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-am-khiphop",
         "emoji":  "😎",
         "title":  "수요일 아침, 출근길에 어깨 펴지는 국힙",
