@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-wed-am-khiphop",
+        "emoji":  "😎",
+        "title":  "수요일 아침, 출근길에 어깨 펴지는 국힙",
+        "desc":  "출근길 자신감 국힙 9곡",
+        "date":  "2026-12-30",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6V5xCAw3lQd7r1tCqemR0z",
+        "youtube":  "",
+        "covers":  [
+                       "covers/wmh-01.jpg",
+                       "covers/wmh-02.jpg",
+                       "covers/wmh-03.jpg",
+                       "covers/wmh-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-tue-eve-nosing1",
         "emoji":  "🤐",
         "title":  "따라 부르면 지는 플리 #1, 2000년대 K-POP",
