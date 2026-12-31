@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-newyear-sunrise",
+        "emoji":  "🌅",
+        "title":  "새해 첫 아침, 해 뜨는 거 보면서 듣는 일본 노래",
+        "desc":  "새해 첫 아침 J-POP 명곡 9곡",
+        "date":  "2026-12-31",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6tQF5Ge3N6EZux7PwWjQE8",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fns-01.jpg",
+                       "covers/fns-02.jpg",
+                       "covers/fns-03.jpg",
+                       "covers/fns-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-first-song",
         "emoji":  "🎆",
         "title":  "자정에 틀 새해 첫 곡 고르는 밤",
