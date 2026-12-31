@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-first-song",
+        "emoji":  "🎆",
+        "title":  "자정에 틀 새해 첫 곡 고르는 밤",
+        "desc":  "소원별 새해 첫 곡 후보 9곡",
+        "date":  "2026-12-31",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0cssSH20qtUvr6DEsg0HLN",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tfs-01.jpg",
+                       "covers/tfs-02.jpg",
+                       "covers/tfs-03.jpg",
+                       "covers/tfs-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-thu-lastday-home",
         "emoji":  "🧣",
         "title":  "12월 31일, 올해 마지막 퇴근길에 듣는 노래",
