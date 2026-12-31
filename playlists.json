@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-fri-newyear-90sdance",
+        "emoji":  "🕺",
+        "title":  "새해 첫날 저녁, 소파에서 벌떡 일어나게 되는 90년대 댄스곡",
+        "desc":  "온 가족 떼춤 90년대 댄스곡 9곡",
+        "date":  "2026-12-31",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/76AMeNYqzONMFHrHM3Wf0B",
+        "youtube":  "",
+        "covers":  [
+                       "covers/fnd-01.jpg",
+                       "covers/fnd-02.jpg",
+                       "covers/fnd-03.jpg",
+                       "covers/fnd-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-fri-newyear-sunrise",
         "emoji":  "🌅",
         "title":  "새해 첫 아침, 해 뜨는 거 보면서 듣는 일본 노래",
