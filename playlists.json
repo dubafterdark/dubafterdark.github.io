@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-thu-lastday-home",
+        "emoji":  "🧣",
+        "title":  "12월 31일, 올해 마지막 퇴근길에 듣는 노래",
+        "desc":  "올해도 버틴 나한테 틀어주는 9곡",
+        "date":  "2026-12-31",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0jZuStTao0nsG1rASjc3IK",
+        "youtube":  "",
+        "covers":  [
+                       "covers/tld-01.jpg",
+                       "covers/tld-02.jpg",
+                       "covers/tld-03.jpg",
+                       "covers/tld-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-wed-night-khiphop",
         "emoji":  "📱",
         "title":  "수요일 밤, “자니?” 보내기 직전에 듣는 이별 국힙",
