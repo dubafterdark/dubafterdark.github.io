@@ -1,53 +1,5 @@
 [
     {
-        "id":  "playlist-fri-newyear-momballad",
-        "emoji":  "🌙",
-        "title":  "새해 첫날 밤, 거실에서 틀면 엄마가 따라 부르는 발라드",
-        "desc":  "부모님 세대 명곡 발라드 9곡",
-        "date":  "2026-12-31",
-        "post":  "",
-        "spotify":  "https://open.spotify.com/playlist/2xIo1OAhZhQlVxGRkCmKJN",
-        "youtube":  "",
-        "covers":  [
-                       "covers/fnm-01.jpg",
-                       "covers/fnm-02.jpg",
-                       "covers/fnm-03.jpg",
-                       "covers/fnm-04.jpg"
-                   ]
-    },
-    {
-        "id":  "playlist-fri-newyear-90sdance",
-        "emoji":  "🕺",
-        "title":  "새해 첫날 저녁, 소파에서 벌떡 일어나게 되는 90년대 댄스곡",
-        "desc":  "온 가족 떼춤 90년대 댄스곡 9곡",
-        "date":  "2026-12-31",
-        "post":  "",
-        "spotify":  "https://open.spotify.com/playlist/76AMeNYqzONMFHrHM3Wf0B",
-        "youtube":  "",
-        "covers":  [
-                       "covers/fnd-01.jpg",
-                       "covers/fnd-02.jpg",
-                       "covers/fnd-03.jpg",
-                       "covers/fnd-04.jpg"
-                   ]
-    },
-    {
-        "id":  "playlist-fri-newyear-sunrise",
-        "emoji":  "🌅",
-        "title":  "새해 첫 아침, 해 뜨는 거 보면서 듣는 일본 노래",
-        "desc":  "새해 첫 아침 J-POP 명곡 9곡",
-        "date":  "2026-12-31",
-        "post":  "",
-        "spotify":  "https://open.spotify.com/playlist/6tQF5Ge3N6EZux7PwWjQE8",
-        "youtube":  "",
-        "covers":  [
-                       "covers/fns-01.jpg",
-                       "covers/fns-02.jpg",
-                       "covers/fns-03.jpg",
-                       "covers/fns-04.jpg"
-                   ]
-    },
-    {
         "id":  "playlist-thu-first-song",
         "emoji":  "🎆",
         "title":  "자정에 틀 새해 첫 곡 고르는 밤",
