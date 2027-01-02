@@ -1,5 +1,20 @@
 [
     {
+        "id":  "playlist-sun-eve-band-3",
+        "emoji":  "🎸",
+        "title":  "연휴 끝, 친구들이랑 헤어지고 집 가는 길에 듣는 한국 밴드 노래",
+        "desc":  "집 가는 길 한국 밴드 9곡",
+        "date":  "2027-01-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/0TeaSihwpOC297SKnayYsm",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sb3-01.jpg",
+                       "covers/sb3-02.jpg",
+                       "covers/sb3-03.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-am-firstmonday",
         "emoji":  "🌅",
         "title":  "새해 첫 월요일, 출근길에 듣는 일본 노래",
