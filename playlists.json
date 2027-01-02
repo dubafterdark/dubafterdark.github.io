@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-eve-nosing3",
+        "emoji":  "🤐",
+        "title":  "따라 부르면 지는 플리 #3, 2010년대 국민 히트곡",
+        "desc":  "커피 내기용 2010년대 히트곡 9곡",
+        "date":  "2027-01-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/2YtYSneyXjEF0RdI91ZXph",
+        "youtube":  "",
+        "covers":  [
+                       "covers/ns3-01.jpg",
+                       "covers/ns3-02.jpg",
+                       "covers/ns3-03.jpg",
+                       "covers/ns3-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-night-jachwi",
         "emoji":  "🌙",
         "title":  "연휴 끝나고 자취방 돌아온 밤에 듣는 잔잔한 팝송",
