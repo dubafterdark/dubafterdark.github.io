@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-sun-night-jachwi",
+        "emoji":  "🌙",
+        "title":  "연휴 끝나고 자취방 돌아온 밤에 듣는 잔잔한 팝송",
+        "desc":  "자취방의 잔잔한 팝송 9곡",
+        "date":  "2027-01-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/5I0ugGOzvmTplHJPTfXLVK",
+        "youtube":  "",
+        "covers":  [
+                       "covers/sjh-01.jpg",
+                       "covers/sjh-02.jpg",
+                       "covers/sjh-03.jpg",
+                       "covers/sjh-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-sun-eve-band-3",
         "emoji":  "🎸",
         "title":  "연휴 끝, 친구들이랑 헤어지고 집 가는 길에 듣는 한국 밴드 노래",
