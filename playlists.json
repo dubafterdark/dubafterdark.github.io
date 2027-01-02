@@ -1,5 +1,21 @@
 [
     {
+        "id":  "playlist-mon-night-jband",
+        "emoji":  "💬",
+        "title":  "새해 첫 출근한 밤, 친구 안부 카톡 보고 듣는 일본 밴드 노래",
+        "desc":  "첫 출근한 밤 일본 밴드 9곡",
+        "date":  "2027-01-02",
+        "post":  "",
+        "spotify":  "https://open.spotify.com/playlist/6Vw9l9dHHMu79rldmiGiAy",
+        "youtube":  "",
+        "covers":  [
+                       "covers/mnj-01.jpg",
+                       "covers/mnj-02.jpg",
+                       "covers/mnj-03.jpg",
+                       "covers/mnj-04.jpg"
+                   ]
+    },
+    {
         "id":  "playlist-mon-eve-nosing3",
         "emoji":  "🤐",
         "title":  "따라 부르면 지는 플리 #3, 2010년대 국민 히트곡",
